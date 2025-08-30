@@ -11,7 +11,7 @@
   "dependencies": {
     "@trustnxt/c2pa-ts": "^0.8.0",
     "c2pa-node": "^0.5.23",
-    "next": "15.2.4",
+    "next": "15.4.7",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
     "sharp": "^0.33.5"
